@@ -10,7 +10,7 @@
 | session_token   | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
-* Extras: user_status.
+* Extras: user_status
 
 
 ## Channels
@@ -45,10 +45,13 @@
 | body            | text          | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
+* Extras: user reactions?
 
-## Direct Messages (WIP)
+
+## Conversations (aka Direct Messages) (WIP)
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
+* Note - direct message "room" very similar to standard chat room.  Does this need a unique table?
