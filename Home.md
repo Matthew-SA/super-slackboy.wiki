@@ -12,14 +12,6 @@
 | updated_at      | datetime      | not null                  |
 * Extras: user_status.
 
-## Joins Table
-| Column          | Data Type     | Details                   |
-| --------------- |:-------------:| ------------------------- |
-| id              | integer       | not null, primary key     |
-| user_id         | integer       | not null, foreign key     |
-| channel_id      | integer       | not null, foreign key     |
-| created_at      | datetime      | not null                  |
-| updated_at      | datetime      | not null                  |
 
 ## Channels
 | Column          | Data Type     | Details                   |
@@ -31,4 +23,14 @@
 | updated_at      | datetime      | not null                  |
 * Extras: Password protected channels.
 * Extras: Hidden channels?
+
+
+## Memberships (working title)
+| Column          | Data Type     | Details                   |
+| --------------- |:-------------:| ------------------------- |
+| id              | integer       | not null, primary key     |
+| user_id         | integer       | not null, foreign key     |
+| channel_id      | integer       | not null, foreign key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
 
