@@ -23,9 +23,10 @@
 | updated_at      | datetime      | not null                  |
 * Extras: Password protected channels.
 * Extras: Hidden channels?
+* Extras: Channel details / descriptions?
 
 
-## Memberships (working title)
+## Memberships (working title - joins users and channels)
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -34,3 +35,20 @@
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
+
+## Messages
+| Column          | Data Type     | Details                   |
+| --------------- |:-------------:| ------------------------- |
+| id              | integer       | not null, primary key     |
+| user_id         | integer       | not null, foreign key     |
+| channel_id      | integer       | not null, foreign key     |
+| body            | text          | not null                  |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+
+## Direct Messages (WIP)
+| Column          | Data Type     | Details                   |
+| --------------- |:-------------:| ------------------------- |
+| id              | integer       | not null, primary key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
