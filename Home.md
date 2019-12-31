@@ -13,6 +13,7 @@
 * Extras: user_status
 
 
+
 ## Channels
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
@@ -24,6 +25,7 @@
 * Extras: Password protected channels.
 * Extras: Hidden channels?
 * Extras: Channel details / descriptions?
+
 
 
 ## Memberships (working title - joins users and channels)
@@ -46,6 +48,7 @@
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 * Extras: user reactions?
+
 
 
 ## Conversations (aka Direct Messages) (WIP)
