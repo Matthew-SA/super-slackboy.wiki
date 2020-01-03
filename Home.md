@@ -22,6 +22,8 @@
 | creator_id      | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
+* creator_id references users.
+
 * Extras: Password protected channels.
 * Extras: Hidden channels?
 * Extras: Channel details / descriptions?
@@ -36,7 +38,8 @@
 | channel_id      | integer       | not null, foreign key     |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
-
+* user_id references users.
+* channel_id references channels.
 
 ## Messages
 | Column          | Data Type     | Details                   |
@@ -47,6 +50,9 @@
 | body            | text          | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
+* user_id references users.
+* channel_id references channels.
+
 * Extras: user reactions?
 
 
