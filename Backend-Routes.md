@@ -4,7 +4,7 @@
 ## API Endpoints
 ### `Users`
 `* GET /api/users/`
-`* POST /api/users/ - sing up`
+`* POST /api/users/` - sing up
 
 ### `Session`
 `* POST /api/session/` - login
