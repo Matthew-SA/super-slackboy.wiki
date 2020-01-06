@@ -42,12 +42,14 @@
 * channel_id references channels.
 
 
-## Conversations (aka Direct Messages) (WIP)
+## Conversations (Direct Messages)
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
+| creator_id      | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
+* creator_id references users.
 * Note - direct message "room" very similar to standard chat room.  Does this need a unique table?
 
 
