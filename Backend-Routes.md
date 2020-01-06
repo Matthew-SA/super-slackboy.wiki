@@ -1,29 +1,29 @@
 ## HTML
-`* GET / StaticPagesController#root`
+* `GET / StaticPagesController#root`
 
 ## API Endpoints
 ### `Users`
-`* GET /api/users/`
-`* POST /api/users/` - sing up
+* `GET /api/users/`
+* `POST /api/users/` - sign up
 
 ### `Session`
-`* POST /api/session/` - login
-`* DELETE `/api/session/` - logout
+* `POST /api/session/` - login
+* `DELETE `/api/session/` - logout
 
 ### `Channel`
-`* GET /api/channels/` - get existing channel
-`* POST /api/channels/` - create channel
-`* PATCH /api/channels/:id/` - edit channel details
-`* DELETE /api/channels/:id/` - delete channel
+* `GET /api/channels/` - get existing channel
+* `POST /api/channels/` - create channel
+* `PATCH /api/channels/:id/` - edit channel details
+* `DELETE /api/channels/:id/` - delete channel
 
 ### `Conversations`
-`* GET /api/conversations/` - get conversation
-`* POST /api/conversations/` - create conversation
-`* DELETE /api/conversations/` - delete conversation
+* `GET /api/conversations/` - get conversation
+* `POST /api/conversations/` - create conversation
+* `DELETE /api/conversations/` - delete conversation
 
 
 ### `Messages`
-`* GET /api/messages/` - get message
-`* POST /api/messages/` - create message
-* PATCH `/api/messages/:id/` - edit message
-* DELETE `/api/messages/:id/` - delete message
+* `GET /api/messages/` - get message
+* `POST /api/messages/` - create message
+* `PATCH `/api/messages/:id/` - edit message
+* `DELETE `/api/messages/:id/` - delete message
