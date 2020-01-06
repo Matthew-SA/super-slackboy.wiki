@@ -3,7 +3,7 @@
 
 ## API Endpoints
 ### `Users`
-* `GET /api/users/`
+* `GET /api/users/`- returns profile info / user search.
 * `POST /api/users/` - sign up
 
 ### `Session`
