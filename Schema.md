@@ -30,7 +30,7 @@
 
 
 
-## Memberships (working title - joins users and channels)
+## Channel Memberships
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -40,6 +40,28 @@
 | updated_at      | datetime      | not null                  |
 * user_id references users.
 * channel_id references channels.
+
+
+## Conversations (aka Direct Messages) (WIP)
+| Column          | Data Type     | Details                   |
+| --------------- |:-------------:| ------------------------- |
+| id              | integer       | not null, primary key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+* Note - direct message "room" very similar to standard chat room.  Does this need a unique table?
+
+
+## Conversation Memberships
+| Column          | Data Type     | Details                   |
+| --------------- |:-------------:| ------------------------- |
+| id              | integer       | not null, primary key     |
+| user_id         | integer       | not null, foreign key     |
+| channel_id      | integer       | not null, foreign key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+* user_id references users.
+* channel_id references channels.
+
 
 ## Messages
 | Column          | Data Type     | Details                   |
@@ -54,13 +76,3 @@
 * channel_id references channels.
 
 * Extras: user reactions?
-
-
-
-## Conversations (aka Direct Messages) (WIP)
-| Column          | Data Type     | Details                   |
-| --------------- |:-------------:| ------------------------- |
-| id              | integer       | not null, primary key     |
-| created_at      | datetime      | not null                  |
-| updated_at      | datetime      | not null                  |
-* Note - direct message "room" very similar to standard chat room.  Does this need a unique table?
