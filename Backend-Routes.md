@@ -8,7 +8,7 @@
 
 ### `Session`
 * `POST /api/session/` - login
-* `DELETE `/api/session/` - logout
+* `DELETE /api/session/` - logout
 
 ### `Channel`
 * `GET /api/channels/` - get existing channel
@@ -25,5 +25,5 @@
 ### `Messages`
 * `GET /api/messages/` - get message
 * `POST /api/messages/` - create message
-* `PATCH `/api/messages/:id/` - edit message
-* `DELETE `/api/messages/:id/` - delete message
+* `PATCH /api/messages/:id/` - edit message
+* `DELETE /api/messages/:id/` - delete message
