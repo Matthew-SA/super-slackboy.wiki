@@ -16,7 +16,7 @@ The following routes, defined in `App`, will render components between the borde
 * `/signup`
   * SessionForm
 
-* `/chat`
+* `/chat` (should this be divided into channel / conversation?)
   * MessageIndex
     * MessageItem
 
@@ -32,5 +32,6 @@ The following routes, defined in `App`, will render components between the borde
 * `/messages/:messageId/edit`
   * MessageForm
 
+* `/channels/
 
 
