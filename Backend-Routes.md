@@ -11,13 +11,15 @@
 * `DELETE /api/session/` - logout
 
 ### `Channel`
-* `GET /api/channels/` - get existing channel
+* `GET /api/channels/` - get channels index
+* `GET /api/channels/:id` - get existing channel
 * `POST /api/channels/` - create channel
 * `PATCH /api/channels/:id/` - edit channel details
 * `DELETE /api/channels/:id/` - delete channel
 
 ### `Conversations`
-* `GET /api/conversations/` - get conversation
+* `GET /api/conversations/` - get conversations index
+* `GET /api/conversations/:id` - get existing conversation
 * `POST /api/conversations/` - create conversation
 * `DELETE /api/conversations/` - delete conversation
 
