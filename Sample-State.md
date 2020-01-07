@@ -20,23 +20,25 @@
         id: 1,
         channelName: 'Cloudspine',
         description: 'lovely in winter',
-        members: [2,7],
+        memberIds: [2,7],
       },
       2: {
         id: 2,
         channelName: 'Tain',
         description: 'where is everyone?',
-        members: [7,2],
+        memberIds: [7,2],
       }
     },
     conversations: {
       1: {
         id: 1,
-        members: [2,7],
+        memberIds: [2,7],
+        messageIds: [1,2],
       }
       2: {
         id: 2,
-        members: [2,7],
+        memberIds: [2,7],
+        messageIds: [1,2],
       }
     },
     messages: {
