@@ -19,7 +19,7 @@
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
 | channel_name    | string        | not null, indexed, unique |
-| creator_id      | string        | not null, indexed, unique |
+| creator_id      | integer       | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 * creator_id references users.
@@ -46,7 +46,7 @@
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
-| creator_id      | string        | not null, indexed, unique |
+| creator_id      | integer       | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 * creator_id references users.
