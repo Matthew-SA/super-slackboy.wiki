@@ -1,3 +1,5 @@
+Matt's Slack is a slack clone that allows users to live chat with one another in user channels and private messages.
+
 1. **`Hosting on Heroku`**
 
 2. **`Auth (Account creation, login, demo account)`**
