@@ -1,4 +1,4 @@
-## Users
+## users
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -12,7 +12,7 @@
 
 
 
-## Channels
+## channels
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -28,7 +28,7 @@
 
 
 
-## Channel Memberships
+## channel_memberships
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -40,7 +40,7 @@
 * channel_id references channels.
 
 
-## Conversations (Direct Messages)
+## conversations
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -51,7 +51,7 @@
 * Note - direct message "room" very similar to standard chat room.  Does this need a unique table?
 
 
-## Conversation Memberships
+## conversation_memberships
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
@@ -63,7 +63,7 @@
 * channel_id references channels.
 
 
-## Messages
+## messages
 | Column          | Data Type     | Details                   |
 | --------------- |:-------------:| ------------------------- |
 | id              | integer       | not null, primary key     |
