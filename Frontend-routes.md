@@ -31,7 +31,3 @@ The following routes, defined in `App`, will render components between the borde
 
 * `/messages/:messageId/edit`
   * MessageForm
-
-* `/channels/
-
-
