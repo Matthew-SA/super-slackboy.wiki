@@ -21,9 +21,10 @@
   * Messages update on other viewers view without refreshing the page
   * User can edit their existing messages
 
-6. Teams or multi-person DM (is this an expansion of an existing feature - DMs?)
+6. `Teams or multi-person DM (is this an expansion of an existing feature - DMs?)`
   * Expand DM to allow for multiple users
 
+7. `Production ReadMe`
 
 Bonus: Search Messages
 Bonus: Notifications
