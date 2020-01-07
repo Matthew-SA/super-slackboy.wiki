@@ -2,4 +2,4 @@
 
 ## Current concerns
 * can frontend /chat be used for channels and direct messages or are two separate frontend routes needed for this?
-* polymorphic associations for messages? (message can only belong to a channel or a conversation.
+* polymorphic associations for messages? (message can only belong to a channel or a conversation)
