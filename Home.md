@@ -1,6 +1,6 @@
 # WELCOME TO MY PROJECT 🗡 
 
-[Amazing placeholder link to project](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki)
+[Amazing placeholder link to project](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Frontend-routes)
 
 * [MVP List](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/MVP-List)
 * [Schema](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Schema)
