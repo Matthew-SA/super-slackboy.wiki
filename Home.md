@@ -5,7 +5,7 @@
 * [MVP List](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/MVP-List)
 * [Schema](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Schema)
 * [Backend Routes](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Backend-Routes)
-* [Frontend Routes](https://github.com/appacademy/bluebird/wiki/frontend-routes)
+* [Frontend Routes](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Frontend-routes)
 * [Sample State](https://github.com/appacademy/bluebird/wiki/sample-state)
 
 
