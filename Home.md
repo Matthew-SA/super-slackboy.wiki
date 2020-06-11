@@ -1,6 +1,6 @@
-# WELCOME TO MY PROJECT 🗡 
+# Welcome to Super SlackBoy 🗡 
 
-[FullStack-Slack-Clone](https://fullstack-slack-clone.herokuapp.com/#/)
+[Live Site](https://super-slackboy.herokuapp.com/#/)
 
 * [MVP List](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/MVP-List)
 * [Schema](https://github.com/Matthew-SA/FullStack-Slack-Clone/wiki/Schema)
